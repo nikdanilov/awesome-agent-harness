@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "categories": [
     {
       "id": "personal",
@@ -28,9 +28,9 @@
       "repo": "openclaw/openclaw",
       "category": "personal",
       "matrixOrder": 1,
-      "stars": 395481,
+      "stars": 395810,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "env": {
         "ownMachine": "available",
         "yourMachine": "default",
@@ -54,9 +54,9 @@
       "repo": "NousResearch/hermes-agent",
       "category": "personal",
       "matrixOrder": 2,
-      "stars": 267245,
+      "stars": 268986,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "env": {
         "ownMachine": "available",
         "yourMachine": "default",
@@ -80,9 +80,9 @@
       "repo": "CopilotKit/OpenBot",
       "category": "personal",
       "matrixOrder": 3,
-      "stars": 14104,
+      "stars": 14855,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "env": {
         "ownMachine": "default",
         "yourMachine": "available",
@@ -106,7 +106,7 @@
       "repo": "ComposioHQ/trustclaw",
       "category": "personal",
       "matrixOrder": 4,
-      "stars": 925,
+      "stars": 927,
       "license": "MIT",
       "pushedAt": "2026-11-17",
       "env": {
@@ -293,16 +293,16 @@
       "name": "Browser Use",
       "repo": "browser-use/browser-use",
       "category": "personal",
-      "stars": 122409,
+      "stars": 122975,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Open-source web automation harness enabling LLM agents to navigate, click, fill forms, and drive local or headless browsers."
     },
     {
       "name": "Aider",
       "repo": "Aider-AI/aider",
       "category": "coding",
-      "stars": 50323,
+      "stars": 50391,
       "license": "Apache-2.0",
       "pushedAt": "2026-05-22",
       "description": "Git-native Python terminal pair programmer with repository mapping, clean multi-file diffs, and automatic commits."
@@ -311,70 +311,70 @@
       "name": "Antigravity",
       "repo": "google-antigravity/antigravity-cli",
       "category": "coding",
-      "stars": 3333,
+      "stars": 3543,
       "license": "",
-      "pushedAt": "2026-11-29",
+      "pushedAt": "2026-12-05",
       "description": "Google's agentic development harness across CLI (`agy`), desktop app, and IDE with a built-in browser agent, sandboxing, and parallel swarms."
     },
     {
       "name": "Claude Code",
       "repo": "anthropics/claude-code",
       "category": "coding",
-      "stars": 157626,
+      "stars": 158424,
       "license": "",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Anthropic's coding harness across terminal, IDE extensions, Chrome extension, and official mobile Remote Control with worktrees, hooks, and scheduled runs."
     },
     {
       "name": "Cline",
       "repo": "cline/cline",
       "category": "coding",
-      "stars": 72008,
+      "stars": 72104,
       "license": "Apache-2.0",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Open-source VS Code agent harness with Plan/Act modes, shadow-git checkpoints, built-in browser control, and MCP."
     },
     {
       "name": "Codex",
       "repo": "openai/codex",
       "category": "coding",
-      "stars": 136893,
+      "stars": 137541,
       "license": "Apache-2.0",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "OpenAI's Rust coding harness across CLI, IDE extensions, desktop, cloud, and mobile-paired remote control with OS sandboxing and scheduled automations."
     },
     {
       "name": "Continue",
       "repo": "continuedev/continue",
       "category": "coding",
-      "stars": 36592,
+      "stars": 36634,
       "license": "Apache-2.0",
-      "pushedAt": "2026-11-29",
+      "pushedAt": "2026-12-03",
       "description": "Open-source IDE coding assistant and agent extension for VS Code and JetBrains supporting bring-your-own models."
     },
     {
       "name": "Crush",
       "repo": "charmbracelet/crush",
       "category": "coding",
-      "stars": 29241,
+      "stars": 29292,
       "license": "FSL-1.1",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Multi-model Go terminal coding harness by Charmbracelet with LSP-aware edits and MCP support."
     },
     {
       "name": "Goose",
       "repo": "aaif-goose/goose",
       "category": "coding",
-      "stars": 57167,
+      "stars": 57405,
       "license": "Apache-2.0",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Single-binary Rust agent harness with native MCP extensions, named sessions, and repeatable headless recipes."
     },
     {
       "name": "Grok Build",
       "repo": "xai-org/grok-build",
       "category": "coding",
-      "stars": 27982,
+      "stars": 28165,
       "license": "Apache-2.0",
       "pushedAt": "2026-09-29",
       "description": "xAI's open-source Rust coding harness with mouse-interactive TUI, headless CI mode, ACP editor integration, worktree subagents, MCP, and LSP."
@@ -383,34 +383,34 @@
       "name": "Kilo Code",
       "repo": "Kilo-Org/kilocode",
       "category": "coding",
-      "stars": 28168,
+      "stars": 28233,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Open-source, model-agnostic coding agent spanning VS Code, JetBrains, CLI, and cloud surfaces."
     },
     {
       "name": "OpenCode",
       "repo": "anomalyco/opencode",
       "category": "coding",
-      "stars": 230221,
+      "stars": 231619,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Open-source terminal, desktop, and self-hosted web/mobile coding harness supporting 75+ model providers and LSP."
     },
     {
       "name": "Pi",
       "repo": "earendil-works/pi",
       "category": "coding",
-      "stars": 124898,
+      "stars": 126076,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Minimalist TypeScript terminal harness built around four core tools (`read`, `write`, `edit`, `bash`) and 25+ lifecycle hooks."
     },
     {
       "name": "better-harness",
       "repo": "QoderAI/better-harness",
       "category": "multiplexers",
-      "stars": 2486,
+      "stars": 2499,
       "license": "MIT",
       "pushedAt": "2026-11-11",
       "description": "Open-source harness engineering toolkit for defining harnesses as code, running controlled experiments, and comparing outcomes."
@@ -419,52 +419,52 @@
       "name": "cmux",
       "repo": "manaflow-ai/cmux",
       "category": "multiplexers",
-      "stars": 29027,
+      "stars": 29106,
       "license": "",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Ghostty-based native terminal multiplexer for AI coding agents with agent-aware notifications, an in-app scriptable split browser, and a companion mobile app."
     },
     {
       "name": "Herdr",
       "repo": "herdrdev/herdr",
       "category": "multiplexers",
-      "stars": 53676,
+      "stars": 54667,
       "license": "Apache-2.0",
-      "pushedAt": "2026-11-19",
+      "pushedAt": "2026-12-05",
       "description": "Rust terminal multiplexer and persistent daemon for coding agents with semantic state tracking (working/blocked/done), multi-machine SSH orchestration, and socket API."
     },
     {
       "name": "oh-my-openagent",
       "repo": "code-yeongyu/oh-my-openagent",
       "category": "multiplexers",
-      "stars": 71229,
+      "stars": 71356,
       "license": "",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Multi-agent orchestration overlay for OpenCode adding parallel subagents, background tasks, and persistent execution modes."
     },
     {
       "name": "OpenHarness",
       "repo": "autonomous-ai/openharness",
       "category": "multiplexers",
-      "stars": 1552,
+      "stars": 1576,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Open-source command center and multiplexer for running parallel coding agent sessions with persistent contexts and messaging."
     },
     {
       "name": "T3 Code",
       "repo": "pingdotgg/t3code",
       "category": "multiplexers",
-      "stars": 84896,
+      "stars": 92232,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Unified desktop, web, and mobile multiplexer for controlling local Claude Code, Codex, and OpenCode sessions over worktrees."
     },
     {
       "name": "Trellis",
       "repo": "mindfold-ai/Trellis",
       "category": "multiplexers",
-      "stars": 15203,
+      "stars": 15201,
       "license": "AGPL-3.0",
       "pushedAt": "2026-09-29",
       "description": "Structured agent harness overlay emphasizing versioned specs, skill recording, and coherent multi-platform workspaces."
@@ -473,16 +473,16 @@
       "name": "OpenHands",
       "repo": "OpenHands/OpenHands",
       "category": "autonomous",
-      "stars": 94624,
+      "stars": 95082,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Open-source autonomous software engineering platform (formerly OpenDevin) with containerized sandboxes, LiteLLM routing, and ACP."
     },
     {
       "name": "SWE-agent",
       "repo": "SWE-agent/SWE-agent",
       "category": "autonomous",
-      "stars": 20897,
+      "stars": 20938,
       "license": "MIT",
       "pushedAt": "2026-11-23",
       "description": "Research-to-production autonomous harness introducing purpose-built Agent-Computer Interfaces for resolving GitHub issues."
@@ -491,9 +491,9 @@
       "name": "TrueForge",
       "repo": "truefoundry/trueforge",
       "category": "autonomous",
-      "stars": 6660,
+      "stars": 6707,
       "license": "MIT",
-      "pushedAt": "2026-11-30",
+      "pushedAt": "2026-12-07",
       "description": "Open-source agent harness managing model loops, MCP tools, skills, sandboxed execution, and approvals via UI, API, and SDK."
     }
   ]
