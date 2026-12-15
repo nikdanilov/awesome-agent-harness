@@ -32,9 +32,9 @@ Every project listed here **owns and executes the agent loop**. Adjacent infrast
 | Harness                          | Own VM | Your Machine | Own Browser | Your Browser | Built-in Apps | MCP |
 | -------------------------------- | :----: | :----------: | :---------: | :----------: | :-----------: | :-: |
 | **OpenClaw** *(396k★ · MIT)*     |   ○    |      ●       |      ●      |      ○       |       ○       |  ○  |
-| **Hermes Agent** *(269k★ · MIT)* |   ○    |      ●       |      ●      |      ○       |       ○       |  ○  |
-| **OpenBot** *(15k★ · MIT)*       |   ●    |      ○       |      ●      |      —       |       ○       |  ●  |
-| **TrustClaw** *(927★ · MIT)*     |   ●    |      —       |      —      |      —       |       ○       |  —  |
+| **Hermes Agent** *(272k★ · MIT)* |   ○    |      ●       |      ●      |      ○       |       ○       |  ○  |
+| **OpenBot** *(16k★ · MIT)*       |   ●    |      ○       |      ●      |      —       |       ○       |  ●  |
+| **TrustClaw** *(926★ · MIT)*     |   ●    |      —       |      —      |      —       |       ○       |  —  |
 | **Poke**                         |   ●    |      —       |      ●      |      —       |       ○       |  ○  |
 | **Grok Bot**                     |   ●    |      ○       |      ●      |      ?       |       ○       |  ○  |
 | **Muse**                         |   ●    |      ○       |      ●      |      ○       |       ○       |  ○  |
@@ -47,9 +47,9 @@ Every project listed here **owns and executes the agent loop**. Adjacent infrast
 | Harness                          | Own App | Terminal | Texting | Chat Apps | Voice | Email |
 | -------------------------------- | :-----: | :------: | :-----: | :-------: | :---: | :---: |
 | **OpenClaw** *(396k★ · MIT)*     |    ●    |    ●     |    ○    |     ○     |   ○   |   —   |
-| **Hermes Agent** *(269k★ · MIT)* |    ●    |    ●     |    ○    |     ○     |   ○   |   ○   |
-| **OpenBot** *(15k★ · MIT)*       |    ●    |    —     |    ○    |     ○     |   ○   |   —   |
-| **TrustClaw** *(927★ · MIT)*     |    ●    |    —     |    —    |     ○     |   —   |   —   |
+| **Hermes Agent** *(272k★ · MIT)* |    ●    |    ●     |    ○    |     ○     |   ○   |   ○   |
+| **OpenBot** *(16k★ · MIT)*       |    ●    |    —     |    ○    |     ○     |   ○   |   —   |
+| **TrustClaw** *(926★ · MIT)*     |    ●    |    —     |    —    |     ○     |   —   |   —   |
 | **Poke**                         |    —    |    —     |    ●    |     ○     |   ●   |   —   |
 | **Grok Bot**                     |    ●    |    —     |    —    |     ○     |   ●   |   ○   |
 | **Muse**                         |    ●    |    —     |    —    |     ○     |   ●   |   ○   |
